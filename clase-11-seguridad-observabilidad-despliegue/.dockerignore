@@ -1,0 +1,15 @@
+# Lo que NO entra a la imagen. Lo más importante: credenciales y datos.
+.env
+*.env
+.env.*
+**/.env
+datos/
+*.db
+*.sqlite
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.ipynb
+app_demo_streamlit.py
+apunte.md
+README.md

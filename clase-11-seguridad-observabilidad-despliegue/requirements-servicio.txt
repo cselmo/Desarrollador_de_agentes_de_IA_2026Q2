@@ -1,0 +1,7 @@
+# Dependencias del SERVICIO (lo que va dentro de la imagen de Docker). Versiones fijadas: la imagen es reproducible.
+fastapi==0.143.2
+uvicorn==0.54.0
+pydantic==2.13.5
+pydantic-settings==2.15.0
+boto3==1.43.105
+numpy==2.2.6

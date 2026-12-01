@@ -136,6 +136,22 @@ bajar "1987_garcia-molina_sagas.pdf" "https://www.cs.cornell.edu/andru/cs711/200
 bajar "1983_bainbridge_ironies-of-automation.pdf" "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf" 1
 bajar "2025_openai_practical-guide-to-building-agents.pdf" "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf" 1
 
+# --- Clase 11: seguridad, observabilidad y despliegue ---
+bajar "2024_nist_ai-600-1-generative-ai-profile.pdf" "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf" 1
+bajar "2023_liu_2306.05499.pdf" "https://arxiv.org/pdf/2306.05499" 3
+bajar "2023_liu_2310.12815.pdf" "https://arxiv.org/pdf/2310.12815" 3
+bajar "2023_yi_2312.14197.pdf" "https://arxiv.org/pdf/2312.14197" 3
+bajar "2024_hines_2403.14720.pdf" "https://arxiv.org/pdf/2403.14720" 3
+bajar "2024_chen_2402.06363.pdf" "https://arxiv.org/pdf/2402.06363" 3
+bajar "2024_debenedetti_2406.13352.pdf" "https://arxiv.org/pdf/2406.13352" 3
+bajar "2023_wei_2307.02483.pdf" "https://arxiv.org/pdf/2307.02483" 3
+bajar "2023_zou_2307.15043.pdf" "https://arxiv.org/pdf/2307.15043" 3
+bajar "2023_inan_2312.06674.pdf" "https://arxiv.org/pdf/2312.06674" 3
+bajar "2023_rebedea_2310.10501.pdf" "https://arxiv.org/pdf/2310.10501" 3
+bajar "2020_carlini_2012.07805.pdf" "https://arxiv.org/pdf/2012.07805" 3
+bajar "2010_sigelman_dapper.pdf" "https://static.googleusercontent.com/media/research.google.com/en//archive/papers/dapper-2010-1.pdf" 1
+bajar "2015_sculley_hidden-technical-debt-ml.pdf" "https://papers.nips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf" 1
+
 # --- Descarga manual (el servidor bloquea descargas automáticas) ---
 echo
 echo "Bajar a mano desde el navegador y guardar en $DEST/:"

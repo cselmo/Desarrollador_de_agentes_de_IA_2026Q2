@@ -36,5 +36,6 @@ El script baja ~80 PDFs (papers de arXiv y algunos libros/papers de acceso abier
 | 8 — Evaluación y mejora de RAG | [`clase-08-evaluacion-mejora-rag/apunte.md`](../clase-08-evaluacion-mejora-rag/apunte.md) |
 | 9 — Herramientas y workflows agénticos | [`clase-09-herramientas-workflows-agenticos/apunte.md`](../clase-09-herramientas-workflows-agenticos/apunte.md) |
 | 10 — LangGraph, human-in-the-loop y MCP | [`clase-10-langgraph-hitl-mcp/apunte.md`](../clase-10-langgraph-hitl-mcp/apunte.md) |
+| 11 — Seguridad, observabilidad y despliegue | [`clase-11-seguridad-observabilidad-despliegue/apunte.md`](../clase-11-seguridad-observabilidad-despliegue/apunte.md) |
 
 Cada apunte empieza con su sección **Fuentes** (qué contiene cada una y por qué se usa) y una tabla de correspondencia con las secciones del notebook de la clase.

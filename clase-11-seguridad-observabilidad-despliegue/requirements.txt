@@ -1,0 +1,5 @@
+# Para correr el NOTEBOOK y la demo (además de lo que usa el servicio)
+-r requirements-servicio.txt
+python-dotenv
+httpx          # TestClient de FastAPI
+streamlit      # demo (app_demo_streamlit.py)
