@@ -18,7 +18,6 @@
 > | 7. Configuración por entorno y health checks | §7, §8 |
 > | 8. Docker y persistencia mínima | §9, §10 |
 > | 9. Demo con Streamlit y checklist de seguridad | §11, §12, §13 |
-> | 10. Laboratorio | §13 |
 
 ---
 
