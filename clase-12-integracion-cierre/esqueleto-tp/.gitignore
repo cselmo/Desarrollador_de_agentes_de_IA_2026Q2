@@ -1,0 +1,15 @@
+# Credenciales: NUNCA al repositorio
+.env
+
+# Estado local (lo crea el backend al arrancar; no se versiona)
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OJO: data/chunks, data/vectorstore y evaluacion/dataset.json SÍ se versionan (los genera ingest.py)

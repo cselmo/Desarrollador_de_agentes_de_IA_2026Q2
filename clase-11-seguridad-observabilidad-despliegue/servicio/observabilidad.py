@@ -3,12 +3,11 @@
 - Cada pedido tiene un trace_id. Todos los eventos de ese pedido lo llevan.
 - Cada etapa (embeddings, recuperación, generación…) es un "span" con su duración y atributos.
 - Los nombres de atributos siguen las convenciones de OpenTelemetry para IA generativa (gen_ai.*).
-- El CONTENIDO (texto de preguntas y respuestas) no se registra salvo que se active, y siempre redactado.
+- No se registran secretos (API keys, credenciales) ni datos personales.
 """
 import contextvars
 import json
 import logging
-import re
 import sys
 import time
 import uuid
@@ -87,21 +86,6 @@ def span(nombre: str, **atributos):
         if lista is not None:
             lista.append({"nombre": nombre, **datos})
         registrar("span", nombre=nombre, **datos)
-
-
-# --- Redacción de datos sensibles (OWASP Logging Cheat Sheet: no registrar tokens, PII, credenciales) ---
-_PATRONES_SENSIBLES = [
-    (re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+"), "<email>"),
-    (re.compile(r"\b(?:AKIA|ASIA)[A-Z0-9]{16}\b"), "<clave_aws>"),
-    (re.compile(r"(?i)\b(api[_-]?key|token|password|contraseña|secret)\b\s*[:=]\s*\S+"), r"\1=<redactado>"),
-    (re.compile(r"\+?\d[\d\s-]{7,}\d"), "<numero>"),
-]
-
-
-def redactar(texto: str) -> str:
-    for patron, reemplazo in _PATRONES_SENSIBLES:
-        texto = patron.sub(reemplazo, texto)
-    return texto
 
 
 def costo_usd(tokens_entrada: int, tokens_salida: int, precio_entrada: float, precio_salida: float) -> float:

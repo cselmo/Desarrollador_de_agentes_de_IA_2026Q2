@@ -16,16 +16,13 @@ class Configuracion(BaseSettings):
     # --- Seguridad ---
     # Formato: "clave1:usuario1,clave2:usuario2". SecretStr: si se imprime, sale como '**********'.
     servicio_api_keys: SecretStr
-    servicio_max_caracteres: int = Field(1000, gt=0)          # tamaño máximo de una pregunta
-    servicio_pedidos_por_minuto: int = Field(10, gt=0)        # límite de tasa por usuario
     servicio_dominios_permitidos: str = "developer.mozilla.org"  # para enlaces/imágenes en la salida
 
     # --- RAG ---
     servicio_umbral_similitud: float = Field(0.25, ge=-1, le=1)
 
-    # --- Observabilidad y costos ---
-    servicio_registrar_contenido: bool = False   # opt-in: el texto de preguntas/respuestas NO se loguea por defecto
-    servicio_precio_entrada_usd_millon: float = 3.0     # valores de ejemplo: verificar el precio vigente
+    # --- Costos (valores de ejemplo: verificar el precio vigente del modelo) ---
+    servicio_precio_entrada_usd_millon: float = 3.0
     servicio_precio_salida_usd_millon: float = 15.0
 
     # --- Persistencia ---

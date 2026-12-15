@@ -1,0 +1,4 @@
+# Todo el proyecto: backend + frontend + evaluación
+-r requirements-backend.txt
+streamlit==1.65.0
+httpx==0.28.1

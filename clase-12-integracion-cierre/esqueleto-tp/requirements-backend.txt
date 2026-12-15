@@ -1,0 +1,9 @@
+# Dependencias del BACKEND (lo que va en la imagen de Docker). Versiones fijadas.
+fastapi==0.143.2
+uvicorn==0.54.0
+pydantic==2.13.5
+pydantic-settings==2.15.0
+python-dotenv==1.2.3
+boto3==1.43.105
+numpy==2.2.6
+langgraph==1.2.15

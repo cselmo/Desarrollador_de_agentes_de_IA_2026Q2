@@ -1,0 +1,17 @@
+# Lo que NO entra a la imagen: credenciales, estado local y lo que no es del backend
+.env
+*.env
+.env.*
+**/.env
+*.db
+*.sqlite
+data/raw/
+evaluacion/
+frontend/
+informe.md
+README.md
+.git/
+.venv/
+__pycache__/
+*.pyc
+data/estado/
